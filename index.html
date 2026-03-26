@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar HTML</title>
+    <link rel="shortcut icon" href="./assets/logo.png" type="image/png">
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+</head>
+
+<body>
+    <header>
+        <img src="./assets/logo.png" alt="Logo" width="50" height="50">
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#learn">Learn</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="https://www.dicoding.com/users/dikahutama/academies" target='_blank'>Creator</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <h1>Belajar Dasar HTML 5</h1>
+                <p>HTML adalah bahasa markup yang digunakan untuk membuat halaman web. pada halaman ini akan dibahas
+                    dasar-dasar HTML 5.</p>
+                <button><a href="#learn">Mulai Belajar</a></button>
+            </div>
+            <aside>
+                <img src="./assets/logo.png" alt="Logo" width="250" height="250">
+            </aside>
+        </section>
+        <section class="learn" id="learn">
+            <h2>Learn</h2>
+            <p>Contoh dibawah ini adalah contoh struktur sederhana dari HTML 5.</p>
+            <div class="learn-content">
+                <div class="learn-item">
+                    <pre>
+                        <code>
+                            &lt;!DOCTYPE html&gt;
+                            &lt;html&gt;
+                                &lt;body&gt;
+                                    &lt;h1&gt;Halo Dunia&lt;/h1&gt;
+                                &lt;/body&gt;
+                            &lt;/html&gt;
+                        </code>
+                    </pre>
+                </div>
+                <div class="learn-item" style="margin-top: 16px;">
+                    <article>
+                        <h3>Penjelasan</h3>
+                        <p>Kode HTML di atas adalah contoh struktur dasar dari HTML 5. Berikut adalah penjelasan dari
+                            setiap bagian kode tersebut:</p>
+                        <div>
+                            <ul>
+                                <li><code>&lt;!DOCTYPE html&gt;</code>: Ini adalah deklarasi tipe dokumen yang
+                                    memberitahu
+                                    browser bahwa dokumen ini adalah dokumen HTML 5.</li>
+                                <li><code>&lt;html&gt;</code>: Ini adalah elemen root dari dokumen HTML. Semua elemen
+                                    HTML
+                                    lainnya berada di dalam elemen ini.</li>
+                                <li><code>&lt;body&gt;</code>: Ini adalah elemen yang berisi konten dari dokumen HTML.
+                                </li>
+                                <li><code>&lt;h1&gt;</code>: Ini adalah elemen heading yang digunakan untuk membuat
+                                    judul
+                                    utama dari dokumen.</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+
+            </div>
+        </section>
+        <section class="about" id="about">
+            <h2>About</h2>
+            <p>HTML adalah bahasa markup yang digunakan untuk membuat halaman web. pada halaman ini akan dibahas
+                dasar-dasar HTML 5.</p>
+        </section>
+        <section class="contact" id="contact">
+            <h2>Contact</h2>
+            <form onsubmit="submitForm()">
+                <label for="name">Nama</label> <br>
+                <input type="text" id="name" name="name" required> <br>
+                <label for="email">Email</label> <br>
+                <input type="email" id="email" name="email" required> <br>
+                <label for="message">Pesan</label> <br>
+                <textarea id="message" name="message" required></textarea> <br>
+                <button type="submit">Kirim</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>Belajar Dasar HTML 5 - Andika Ega Hutama</p>
+    </footer>
+    <script>
+        function submitForm() {
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const message = document.getElementById('message').value;
+            alert(`Berhasil submit \nNama: ${name}\nEmail: ${email}\nPesan: ${message}`);
+        }
+    </script>
+</body>
+
+</html>
